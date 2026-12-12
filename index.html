@@ -665,21 +665,34 @@ footer p{max-width:820px;margin:0 auto 8px}
   var oferta = document.getElementById('oferta');
   var floatCta = document.getElementById('floatCta');
   var ofertaVisible = false;
+  var ctaVisibleCount = 0;
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function onScroll(){
+  function updateFloat(){
     var past = window.scrollY > window.innerHeight * 2;
-    var show = past && !ofertaVisible;
+    var show = past && !ofertaVisible && ctaVisibleCount === 0;
     floatCta.classList.toggle('show', show);
   }
   if('IntersectionObserver' in window && oferta){
     new IntersectionObserver(function(entries){
       ofertaVisible = entries[0].isIntersecting;
-      onScroll();
+      updateFloat();
     },{threshold:0.15}).observe(oferta);
   }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  window.addEventListener('resize', onScroll);
-  onScroll();
+  if('IntersectionObserver' in window){
+    /* flutuante some onde já há CTA na tela (exceto o dele próprio) */
+    var ctaObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ ctaVisibleCount++; } else if(ctaVisibleCount > 0){ ctaVisibleCount--; }
+      });
+      updateFloat();
+    },{threshold:0.35});
+    document.querySelectorAll('[data-scroll-oferta]').forEach(function(el){
+      if(!el.closest('#floatCta')) ctaObserver.observe(el);
+    });
+  }
+  window.addEventListener('scroll', updateFloat, {passive:true});
+  window.addEventListener('resize', updateFloat);
+  updateFloat();
   document.querySelectorAll('[data-scroll-oferta]').forEach(function(el){
     el.addEventListener('click', function(e){
       e.preventDefault();
