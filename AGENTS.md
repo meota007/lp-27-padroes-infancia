@@ -25,10 +25,17 @@ Repo: `github.com/meota007/lp-27-padroes-infancia`, branch `master`.
 ## Bônus Comunidade WhatsApp (os 100 primeiros)
 
 - Card `.bonus-destaque`, largura cheia, logo após `.rec-grid` na seção `recebe`, `data-od-id="bonus-comunidade"`.
-- Selo "Bônus exclusivo · Só para os 100 primeiros", ícone WhatsApp em bloco bordo, kicker "Bônus".
+- Selo "Bônus exclusivo · Só para os 100 primeiros", ícone WhatsApp em bloco bordo, sem kicker ("Bônus" repetia o selo).
 - Título neutro (página também fala com homens): "Comunidade 27 Padrões no WhatsApp: atravessar junto transforma".
-- Lead + 4 bullets (troca de experiências, encontros online ao vivo, interação direta com Sergio, aprendizado contínuo) + caixa de urgência tracejada citando o limite de 100 vagas.
+- Lead + 3 bullets (troca de experiências, encontros online ao vivo, interação direta com Sergio) + caixa de urgência tracejada citando o limite de 100 vagas. (Pendente confirmar com o Sergio o limite e os itens "encontros ao vivo" e "interação direta".)
 - Na oferta, linha sem preço: "Bônus: Comunidade 27 Padrões no WhatsApp" / "Exclusivo" — não altera total nem economia.
+
+## Imagens, pesos e tokens visuais
+
+- `furadeira.webp` (1152x864, ~56 KB) substitui `furadeira.png` no `index.html`, com `width="1152" height="864"`, `loading="lazy"` e `decoding="async"`. O `furadeira.png` continua na pasta porque `index-anterior.html` ainda aponta para ele e nunca deve ser editado.
+- `contexto-conversa-noturna.webp` (800x1000, foto gerada por IA via OpenAI `gpt-image-2`) fica na seção `dialogo-negativo`, em `.neg-grid` (foto à esquerda, lista de pensamentos à direita; empilha em até 1024 px).
+- `mockup-produto.webp` (1440x972, composto a partir das páginas reais `ebook-27-padroes-A4-FINAL.html`, `checklist-27-padroes-FINAL.html` e `desafio-21-dias-FINAL.html`, mais card do áudio) fica em `.product-mock`, antes de `.rec-grid` na seção `recebe`.
+- Raio padrão: 16 px para cartões, 10 px para blocos internos, 999 px para pílulas, 12 px para botões. Sombra única de cartão: `--shadow-lift: 0 6px 20px rgba(43,33,27,.05)`. Sem a faixa girada "ACESSO IMEDIATO" na oferta (removida por duplicar o eyebrow).
 
 ## Objeções (seção `objecoes`)
 
