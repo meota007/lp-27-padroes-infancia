@@ -40,6 +40,7 @@ Repo: `github.com/meota007/lp-27-padroes-infancia`, branch `master`.
 ## Objeções (seção `objecoes`)
 
 - Quatro cards; o 4º é o de pertencimento/medo — **regra do usuário: o título e o corpo não podem falar de preço, valor, pagamento, investimento ou "PDF"**; só emocional.
+- A objeção de preço é respondida dentro da oferta, no bloco `.price-answer` logo acima do CTA ("R$ 47 por um PDF é caro."), e não nos cards de objeção.
 - Estado atual (título + corpo):
   - Título: **"“Será que isso é para mim?”"**
   - Corpo: "Se você repete o mesmo roteiro no amor, no trabalho ou na família, é para você. Você não precisa lembrar da infância em detalhes nem ler tudo: o checklist mostra os seus 3 padrões dominantes e cada um tem um primeiro passo pequeno, de poucos minutos, para aplicar no mesmo dia. Um padrão por vez, no seu ritmo."
