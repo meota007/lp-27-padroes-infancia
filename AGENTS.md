@@ -15,9 +15,9 @@ Repo: `github.com/meota007/lp-27-padroes-infancia`, branch `master`.
 
 ## Oferta e preço (estado atual)
 
-- **R$ 47** à vista, ou **10x de R$ 5,65** no cartão.
-- Ancoragem: valores dos 4 materiais riscados com `<s>` (R$ 97, R$ 27, R$ 47, R$ 37) e total `<s>R$ 208</s>` — o rótulo "Tudo isso deveria custar:" fica **limpo** em negrito (só o valor é riscado).
-- Selo de economia: "Você economiza **R$ 161** nesta página" (208 − 47).
+- **R$ 47** à vista, ou **10x de R$ 5,65** no cartão, com juros.
+- Ancoragem: valores dos 4 materiais riscados com `<s>` (R$ 97 guia, R$ 37 checklist, R$ 27 áudio, R$ 47 desafio) e total `<s>R$ 208</s>` — o rótulo "Tudo isso deveria custar:" fica **limpo** em negrito (só o valor é riscado).
+- Selo de economia: "São R$ 208 em materiais por R$ 47".
 - Garantia de 7 dias: "devolvemos os R$ 47".
 - Checklist obrigatório ao mudar preço (grep): hero pill ("R$ 47 · acesso imediato"), H2 da seção `recebe`, objeção (não citar preço — ver abaixo), garantia, sub do CTA final, micro da oferta, meta description. Valores antigos (R$ 67, R$ 141, "Pagamento único") não devem sobrar.
 - Checkout: `CHECKOUT_URL` e `href` de `btnOferta`/`btnFinal` = `https://pay.kiwify.com.br/dN2rxLV` (JS aplica `target="_blank"` e `rel="noopener"`). O preço exibido precisa bater com o configurado no produto Kiwify.
@@ -25,7 +25,7 @@ Repo: `github.com/meota007/lp-27-padroes-infancia`, branch `master`.
 ## Bônus Comunidade WhatsApp (os 100 primeiros)
 
 - Card `.bonus-destaque`, largura cheia, logo após `.rec-grid` na seção `recebe`, `data-od-id="bonus-comunidade"`.
-- Selo "Bônus exclusivo · Só para os 100 primeiros", ícone WhatsApp em bloco bordo, kicker "Bônus · Exclusivo".
+- Selo "Bônus exclusivo · Só para os 100 primeiros", ícone WhatsApp em bloco bordo, kicker "Bônus".
 - Título neutro (página também fala com homens): "Comunidade 27 Padrões no WhatsApp: atravessar junto transforma".
 - Lead + 4 bullets (troca de experiências, encontros online ao vivo, interação direta com Sergio, aprendizado contínuo) + caixa de urgência tracejada citando o limite de 100 vagas.
 - Na oferta, linha sem preço: "Bônus: Comunidade 27 Padrões no WhatsApp" / "Exclusivo" — não altera total nem economia.
